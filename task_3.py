@@ -6,6 +6,8 @@ world_champions = {
     2018: 'Франция',
 }
 
+world_champions[2022] = 'Аргентина'
+
 for year, country in world_champions.items():
     print(year, '-', country)
  
